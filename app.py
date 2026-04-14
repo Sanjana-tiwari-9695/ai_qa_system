@@ -1,9 +1,6 @@
-document = """
-Diabetes is a chronic disease that affects how your body turns food into energy.
-It happens when your body either doesn't make enough insulin or can't use it effectively.
-Common symptoms include increased thirst, frequent urination, and fatigue.
-Treatment includes diet control, exercise, and medication.
-"""
+with open("data.txt", "r") as file:
+    document = file.read()
+
 
 # Split into chunks
 chunks = document.split(".")
